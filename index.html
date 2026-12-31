@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Admin Dashboard</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Add New Student</h2>
+
+        <form id="studentForm">
+
+            <label for="studentName">Enter Name:</label>
+            <input type="text" id="studentName" placeholder="Student Name" required>
+
+            <label for="rollNo">Enter Roll No:</label>
+            <input type="text" id="rollNo" placeholder="Roll Number" required>
+
+            <label for="department">Enter Department:</label>
+            <input type="text" id="department" placeholder="Department" required>
+
+            <label for="email">Enter Email:</label>
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+
+        <h2>Student Records</h2>
+
+        <input type="text" id="search" placeholder="Search Student">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Department</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
